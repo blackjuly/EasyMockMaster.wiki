@@ -17,3 +17,8 @@
 1. 项目中使用了OKHttp做为网络请求框架
 2. 想尝试使用[easymock](https://github.com/easy-mock/easy-mock/blob/dev/README.zh-CN.md)作为mock工具
 3. 最好后端的接口文档为swagger，否则使用EasyMock维护接口不是很友好
+
+## app示例效果
+
+[singlemock](./images/singlemock.gif)
+
