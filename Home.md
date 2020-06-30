@@ -20,5 +20,5 @@
 
 ## app示例效果
 
-[singlemock](./images/singlemock.gif)
+![singlemock](./images/singlemock.gif)
 
